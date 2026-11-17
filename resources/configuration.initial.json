@@ -1,0 +1,25 @@
+{
+    "schema": 1,
+    "parameters": {
+        "framework": {
+            "name": "Ender Console",
+            "locale": "fr",
+            "locales": [
+                "fr",
+                "en"
+            ]
+        }
+    },
+    "modules": [],
+    "services": {
+        "App\\Command\\HelloCommand": {
+            "class": "App\\Command\\HelloCommand",
+            "arguments": []
+        }
+    },
+    "commands": [
+        "App\\Command\\HelloCommand"
+    ],
+    "routes": [],
+    "environments": []
+}
